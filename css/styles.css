@@ -102,3 +102,126 @@ ul {
     }
 
 }
+/* Hero Section */
+
+.hero {
+    width: 100%;
+    min-height: 550px;
+    padding: 100px 24px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 40%,
+            rgba(214, 249, 138, 0.10),
+            transparent 50%
+        );
+}
+.hero__content {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+.hero__title {
+    max-width: 800px;
+
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    color: var(--color-text);
+}
+.hero__description {
+    max-width: 600px;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: var(--color-muted);
+}
+.hero__form {
+    width: 100%;
+    max-width: 420px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 5px;
+
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+
+    background-color: transparent;
+}
+.hero__form input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 12px 16px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    font-size: 12px;
+}
+
+.hero__form input::placeholder {
+    color: var(--color-muted);
+}
+.hero__form button {
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: var(--radius-pill);
+
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.hero__form button:hover {
+    background-color: #c5ed75;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+@media (min-width: 768px) {
+
+    .hero {
+        min-height: 600px;
+        padding: 120px 40px;
+    }
+
+    .hero__content {
+        gap: 28px;
+    }
+
+}
