@@ -592,3 +592,102 @@ ul {
     padding: 100px 40px;
   }
 }
+/* FOOTER */
+
+.footer {
+  width: 100%;
+  background-color: var(--color-footer);
+  padding: 60px 24px 24px;
+}
+
+.footer__content {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+/* FOOTER BRAND */
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer__logo {
+  color: var(--color-text);
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer__description {
+  max-width: 350px;
+
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* FOOTER NAVIGATION */
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer__nav a {
+  color: var(--color-muted);
+  font-size: 13px;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.footer__nav a:hover {
+  color: var(--color-accent);
+}
+
+/* FOOTER BOTTOM */
+
+.footer__bottom {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 40px auto 0;
+  padding-top: 24px;
+
+  border-top: 1px solid rgba(138, 147, 166, 0.2);
+}
+
+.footer__bottom p {
+  color: var(--color-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+/* TABLETS AND DESKTOP */
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 70px 40px 24px;
+  }
+
+  .footer__content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .footer__nav {
+    justify-content: flex-end;
+  }
+
+  .footer__bottom p {
+    text-align: left;
+  }
+}
